@@ -105,6 +105,8 @@ else
 
 MyKey의 값을 1 증가시키는 예제로 값이 없다면 0으로 시작합니다.
 
+## ClientData
+
 ```C#
 ServerAPI.Start("GroupName");
 GetData getData;
